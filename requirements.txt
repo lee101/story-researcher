@@ -1,0 +1,18 @@
+# Requirements for Research Agent and Story Generator
+
+# No external dependencies required!
+# This project uses only Python standard library modules:
+# - json
+# - time
+# - subprocess
+# - hashlib
+# - statistics
+# - dataclasses
+# - datetime
+# - pathlib
+# - re
+
+# Optional: Install lynx for web searching (system package)
+# Ubuntu/Debian: sudo apt-get install lynx
+# MacOS: brew install lynx
+# The code will still work without lynx but web searches will fail
